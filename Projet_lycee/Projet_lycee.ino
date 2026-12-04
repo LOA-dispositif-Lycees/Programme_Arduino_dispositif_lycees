@@ -191,7 +191,7 @@ void loop() {
     
     // 2. Envoi des données
     btSerial.listen(); // 2 périphériques sur SoftwareSerial : on demande d'écouter le bluetooth 
-    delay (1000); // on lui laisse le temps de recevoir les données
+    delay (5500); // on lui laisse le temps de recevoir les données
 
     // Buffer unique
     char rxBuffer[32];
